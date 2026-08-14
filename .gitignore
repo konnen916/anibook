@@ -1,0 +1,15 @@
+# node
+node_modules/
+dist/
+
+# python
+__pycache__/
+*.py[cod]
+
+# editor / tooling
+.claude/
+.vscode/
+.idea/
+
+# local state
+*.log

@@ -1,0 +1,48 @@
+body{
+  margin:0;
+  background:#1a1a1a;
+  color:#ccc;
+  font:14px/1.4 Arial,Helvetica,sans-serif;
+}
+a{color:#7ba7cc;text-decoration:none;cursor:pointer}
+a:hover{text-decoration:underline}
+button{font:inherit;cursor:pointer;background:#2a2a2a;color:#ccc;border:1px solid #444;padding:4px 10px}
+button:hover{background:#333}
+input{background:#111;color:#ccc;border:1px solid #444;padding:4px 6px;font:inherit}
+img{background:#222}
+
+.nav{padding:8px;border-bottom:1px solid #333}
+.nav a{margin-right:14px}
+.nav a.on{color:#ccc;font-weight:bold;text-decoration:none}
+.nav .st{color:#777;font-size:12px}
+
+.page{padding:10px}
+.searchrow{margin-bottom:10px}
+.searchrow input{width:300px}
+.count{color:#777;font-size:12px;margin-bottom:10px}
+
+/* grid */
+.grid{display:flex;flex-wrap:wrap;gap:10px}
+.tile{width:140px;background:none;border:0;padding:0;text-align:center;color:#ccc}
+.tile img{width:140px;height:200px;object-fit:cover;display:block}
+.tile .t{font-size:12px;margin-top:4px}
+.tile:hover .t{color:#7ba7cc}
+.tile .s{font-size:11px;color:#777}
+
+/* detail */
+.detail img{float:left;width:180px;margin:0 14px 10px 0}
+.detail h2{font-size:18px;margin:0 0 4px}
+.detail .meta{color:#777;font-size:12px;margin-bottom:8px}
+.detail p{max-width:70ch;margin:8px 0}
+.eps{clear:both;padding-top:10px}
+.eps a{margin-right:8px;line-height:1.9}
+.recs{margin-top:12px}
+.recs div{padding:1px 0}
+
+.empty{color:#777;padding:20px 0}
+.toast{position:fixed;bottom:0;left:0;right:0;background:#000;border-top:1px solid #444;
+  padding:6px 10px;font-size:13px;display:none}
+.toast.show{display:block}
+.toast .loading{color:#ccc}
+.toast .playing{color:#7a9}
+.toast .error{color:#d66}
